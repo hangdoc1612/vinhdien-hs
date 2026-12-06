@@ -156,7 +156,7 @@ try {
         if (botToken && chatId) {
           const value = (key) => fields[key] || 'Chưa cung cấp';
 
-// Tính tiền góp hàng tháng theo công thức Thế Anh Apple
+// Tính tiền góp hàng tháng theo công thức Vĩnh Diện Apple
 const debtAmount = Number(
   String(value('debt_amount') || '').replace(/\D/g, '')
 ) || 0;
